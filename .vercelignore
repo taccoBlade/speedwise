@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+tests/
+visuals/
+Both_Ideas_Explained.pptx
+SPEEDWISE_10_on_10_Execution_Brief.pdf
+*.log
+*.tmp

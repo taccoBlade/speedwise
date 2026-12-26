@@ -1,0 +1,14 @@
+metric,unit,value_2023,value_2024,source_document,source_url,verification_status
+Total Road Accidents,count,480583,487707,MoRTH Transport Research Wing — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_CROSSCHECKED_VERIFY_EXACT_TABLE_NO_IN_PDF
+Total Fatalities (Persons Killed),count,172890,177175,MoRTH Transport Research Wing — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_CROSSCHECKED_VERIFY_EXACT_TABLE_NO_IN_PDF
+Total Persons Injured,count,462825,471441,MoRTH Transport Research Wing — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_CROSSCHECKED_VERIFY_EXACT_TABLE_NO_IN_PDF
+Crash Severity (Deaths per 100 Accidents),deaths/100 crashes,36.0,36.3,DERIVED from Total Fatalities / Total Accidents × 100 (MoRTH 2023 & 2024),https://morth.gov.in/road-accident-in-india,DERIVED_FROM_SOURCED
+National Highways (+ Expressways) Accidents,count,150177,150958,MoRTH — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_CROSSCHECKED_VERIFY_EXACT_TABLE_NO_IN_PDF
+National Highways (+ Expressways) Fatalities,count,63112,64772,MoRTH — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_CROSSCHECKED_VERIFY_EXACT_TABLE_NO_IN_PDF
+National Highways Share of Accidents,percent,31.2,31.0,DERIVED from NH Accidents / Total Accidents × 100,https://morth.gov.in/road-accident-in-india,DERIVED_FROM_SOURCED
+National Highways Share of Fatalities,percent,36.5,36.6,DERIVED from NH Fatalities / Total Fatalities × 100,https://morth.gov.in/road-accident-in-india,DERIVED_FROM_SOURCED
+Over-Speeding Share of Fatalities,percent,68.1,70.3,MoRTH — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_SECONDARY_VERIFY_AGAINST_PDF
+Rural / Non-Urban Share of Fatalities,percent,68.5,70.8,MoRTH — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_SECONDARY_VERIFY_AGAINST_PDF
+Two-Wheeler Share of Fatalities,percent,44.8,46.2,MoRTH — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_SECONDARY_VERIFY_AGAINST_PDF
+Pedestrian Share of Fatalities,percent,,20.6,MoRTH — Road Accidents in India (2024),https://morth.gov.in/road-accident-in-india,SOURCED_SECONDARY_VERIFY_AGAINST_PDF
+Ages 18-45 Share of Fatalities,percent,66.4,66.1,MoRTH — Road Accidents in India (2023 & 2024),https://morth.gov.in/road-accident-in-india,SOURCED_SECONDARY_VERIFY_AGAINST_PDF

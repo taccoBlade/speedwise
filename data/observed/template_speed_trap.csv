@@ -1,0 +1,1 @@
+record_id,timestamp_iso,stretch_name,road_class,chainage_or_gps,zone,direction,vehicle_class,trap_length_m,delta_t_s,speed_kmh,v_low_kmh,v_high_kmh,error_pct,light_weather,vantage,video_or_photo_ref,notes,provenance,run_id

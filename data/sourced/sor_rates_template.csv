@@ -1,0 +1,10 @@
+treatment_id,treatment_name,unit_basis,capital_inr,annual_om_inr,replacement_years,replacement_inr,source_doc,source_page_or_item,effective_date,source_status,verified_flag,source_name,source_url_or_doc,year,exact_page_or_table,provenance
+T1,Conventional Speed Hump (circular),per hump (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T2,Unlit Chicane / Horizontal Deflection,per unit (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T3,Flat-Top Speed Table / Raised Pedestrian Crossing,per table (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T4,Staged Transverse Bar Markings (TBM),per approach set (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T5,Retroreflective Gateway Sign Assembly (IRC:67),per gateway set (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T6,Solar Road Studs / Flashing Warning Blinkers,per corridor set (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T7,Approach Rumble Strips (tangent-only),per approach set (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T8,Pedestrian Refuge Island,per island (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED
+T9,Junction Lighting & Thermoplastic Shoulder Delineation,per stretch set (fill from official SoR),,,,,,,PENDING_VERIFICATION,false,,Verify from official State R&B / PMGSY SoR PDF,,,SOURCED

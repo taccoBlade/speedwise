@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 30,
+      "excludeFiles": "{.venv/**,tests/**,docs/**,visuals/**,*.pptx,SPEEDWISE_10_on_10_Execution_Brief.pdf,.streamlit/**,app.py}"
+    }
+  }
+}
